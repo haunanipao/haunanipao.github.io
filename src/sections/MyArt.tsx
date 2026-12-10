@@ -5,7 +5,7 @@
 import { motion } from "framer-motion";
 import { fadeUp, stagger } from '../styles/animations';
 import { myArtIntro } from '../data/portfolioData';
-// import { MoonPhase } from '../components/MoonPhase';
+import { ArtGallery } from "../components/ArtGallery";
 
 const instaInfo = {
   label: "My Instagram",
@@ -30,31 +30,12 @@ export const MyArt = () => {
           <p className="text-2xl mb-8 text-alt">{myArtIntro.desc}</p>
         </motion.div>
 
-        {/* Mahina in Space */}
-        {/* <motion.div 
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="hidden lg:flex items-center justify-center mb-3"
-          className="max-w-xs">
-          <MoonPhase />
-        </motion.div> */}
-
         <motion.div {...fadeUp} className="flex flex-col items-center gap-12"
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
         >
-          <div className="relative w-full max-w-5xl mx-auto overflow-hidden rounded-2xl shadow-2xl bg-card">
-            <img 
-              src={myArtIntro.src} 
-              alt={myArtIntro.alt}
-              className="w-auto h-auto object-cover"
-            />
-            <div className="p-6 bg-card border-t border-white/5">
-              <p className="text-base leading-relaxed text-alt italic">{myArtIntro.alt}</p>
-            </div>
-          </div>
+          <ArtGallery />
 
           <div className="flex flex-wrap justify-center gap-6">
             <a
