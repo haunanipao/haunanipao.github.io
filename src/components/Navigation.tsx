@@ -10,7 +10,14 @@ import { Logo } from '../components/Logo';
 import { PortfolioButton } from '../components/Button';
 import { contact } from '../data/portfolioData';
 
-const navLabel = ["skills", "work", "principles", "community", "contact"];
+const navItems = [
+  { id: "skills", label: "Skills" },
+  { id: "work", label: "Work" },
+  { id: "principles", label: "Principles" },
+  { id: "community", label: "Community" },
+  { id: "myArt", label: "My Art" },
+  { id: "contact", label: "Contact" },
+];
 
 export const Navigation = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -40,10 +47,8 @@ export const Navigation = () => {
     };
 
     const observer = new IntersectionObserver(observerCallback, observerOptions);
-    // Observe all labels + the hero
-    const sectionsToObserve = [...navLabel, "hero"];
+    const sectionsToObserve = [...navItems.map(({ id }) => id), "hero"];
 
-    // Observe all sections defined in your navLabel
     sectionsToObserve.forEach((id) => {
       const element = document.getElementById(id);
       if (element) observer.observe(element);
@@ -71,18 +76,18 @@ export const Navigation = () => {
           <Logo onClick={() => scrollTo("hero")} 
             className={`transition-colors ${activeSection === "hero" ? "text-primary" : "text-white"}`}/>
           
-          <ul className="hidden md:flex gap-8 list-none m-0 p-0">
-            {navLabel.map((item) => (
-              <li key={item} className="flex flex-col items-center">
+          <ul className="hidden md:flex gap-4 lg:gap-8 list-none m-0 p-0">
+            {navItems.map(({ id, label }) => (
+              <li key={id} className="flex flex-col items-center">
                 <button
-                  onClick={() => scrollTo(item)}
-                  className={`text-xs font-semibold tracking-widest uppercase transition-all duration-200 
-                    ${activeSection === item ? "nav-link-active" : "text-alt nav-hover"}`}>
-                  {item}
+                  onClick={() => scrollTo(id)}
+                  className={`whitespace-nowrap text-xs font-semibold tracking-widest uppercase transition-all duration-200
+                    ${activeSection === id ? "nav-link-active" : "text-alt nav-hover"}`}>
+                  {label}
                 </button>
                 
                 {/* The Thematic Marker */}
-                {activeSection === item && (
+                {activeSection === id && (
                   <motion.div 
                     layoutId="activeMarker" // Framer Motion magic to slide the icon between links
                     className="text-primary mt-1">
@@ -115,13 +120,13 @@ export const Navigation = () => {
             animate={{ opacity: 1, y: 0 }}
             className="md:hidden absolute top-full left-0 right-0 border-b py-4 px-6 space-y-3 nav-glass"
           >
-            {navLabel.map((item) => (
+            {navItems.map(({ id, label }) => (
                 <button
-                  key={item}
-                  onClick={() => scrollTo(item)}
+                  key={id}
+                  onClick={() => scrollTo(id)}
                   className={`block w-full text-left py-4 text-xs font-semibold tracking-widest uppercase border-b border-white/5 
-                    ${activeSection === item ? "nav-link-active" : "text-alt nav-hover"}`}>
-                  {item}
+                    ${activeSection === id ? "nav-link-active" : "text-alt nav-hover"}`}>
+                  {label}
                 </button>
               ),
             )}
