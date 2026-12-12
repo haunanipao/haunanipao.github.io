@@ -124,13 +124,13 @@ export function ArtGallery() {
                 initial={reduceMotion ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: reduceMotion ? 0 : 0.18 }}
-                className="mx-auto overflow-hidden rounded-2xl bg-card"
+                className={`mx-auto overflow-hidden bg-card ${selected.id === "caterday" ? "" : "rounded-2xl"}`}
                 style={{
                   aspectRatio: `${activeImage.width} / ${activeImage.height}`,
                   width: `${selected.detailWidthPercent ?? 100}%`,
                 }}
               >
-                <img src={activeImage.src} alt={activeImage.alt} width={activeImage.width} height={activeImage.height} className="h-auto w-full" />
+                <img src={activeImage.src} alt={activeImage.alt} width={activeImage.width} height={activeImage.height} className="block h-auto w-full rounded-[inherit]" />
               </motion.div>
             </div>
 
@@ -201,23 +201,21 @@ export function ArtGallery() {
                     setImageIndex(0);
                     setSelectedId(piece.id);
                   }}
-                  className={`group relative mb-3 block w-full break-inside-avoid overflow-hidden rounded-2xl bg-card text-left ${focusRing}`}
+                  className={`group relative mb-3 block w-full break-inside-avoid overflow-hidden bg-card text-left ${piece.id === "caterday" ? "" : "rounded-2xl"} ${focusRing}`}
                 >
-                  <span className="block" style={{ aspectRatio: `${cover.width} / ${cover.height}` }}>
+                  <span className="block rounded-t-[inherit]" style={{ aspectRatio: `${cover.width} / ${cover.height}` }}>
                     <img
                       src={cover.src}
                       alt={cover.alt}
                       width={cover.width}
                       height={cover.height}
                       loading="lazy"
-                      className="h-auto w-full"
+                      className="block h-auto w-full rounded-t-[inherit]"
                     />
                   </span>
                   <span className="block border-t border-white/10 bg-card px-4 py-3">
                     <span className="block font-brand text-lg font-semibold text-main group-hover:text-primary">{piece.title}</span>
-                    <span className="block text-sm text-secondary">
-                      {piece.medium}{piece.additionalImages?.length ? ` · ${piece.additionalImages.length + 1} images` : ""}
-                    </span>
+                    <span className="block text-sm text-secondary">{piece.medium}</span>
                   </span>
                 </button>
               );

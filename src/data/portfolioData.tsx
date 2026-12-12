@@ -116,6 +116,7 @@ export const artworks: Artwork[] = [
     alt: "Abstract beach sunset with bands of pink, teal, and orange, dotted with bright marks and stars.",
     width: 937,
     height: 1350,
+    detailWidthPercent: 80,
     description: "A sketchbook study of a sunset at the beach, using bands of colour and repeated marks to suggest light on the water.",
     materials: "Posca and Molotow acrylic markers in a Leuchtturm1917 notebook",
   },
