@@ -5,6 +5,12 @@
 import ImageHPao from '../assets/haunanipao.png';
 import SunsetArt from '../assets/sunset.july2026.png';
 import RangitotoArt from '../assets/rangitoto2026.png';
+import CaterdayArt from '../assets/caterday.may.2026.png';
+import FramedArt from '../assets/BB-Framed.png';
+import HareArt from '../assets/hare.jpg';
+import HartArt from '../assets/hart.jpg';
+import HedwigArt from '../assets/hedwig.jpg';
+import StarlingArt from '../assets/starling.jpg';
 import {
   Calendar,  Github,  Linkedin,  Link2,  Menu,  X,  Code,  Users,  Lightbulb,  Palette,  Target,  Compass,  MessageCircle,  Search,  ArrowRight,  ArrowUpRight,  Sparkles,} from "lucide-react";
 
@@ -51,20 +57,57 @@ export const myArtIntro = {
     desc: "There was a stretch where my “drawing” was nothing but wireframes—boxes, arrows, and flows.  In tech, there’s an assumption that if you’re a designer, you must have drawing skills, right? Well, that was not always the case for my work. In recent years, I practice my creativity through illustration and coding. I explore art across styles, and I keep building my self-taught practice in both digital and traditional mediums. Making something, just for the sake of it, keeps me curious, stretches my abilities, and—honestly—keeps it fun.", 
 };
 
-type Artwork = {
-  id: string;
-  title: string;
-  medium: "Traditional" | "Digital";
-  src: string | null;
+type ArtworkImage = {
+  src: string;
   alt: string;
   width: number;
   height: number;
+};
+
+type Artwork = ArtworkImage & {
+  id: string;
+  title: string;
+  medium: "Traditional" | "Digital";
+  cover?: ArtworkImage;
+  additionalImages?: ArtworkImage[];
+  detailWidthPercent?: number;
   description: string;
-  materials: string;
+  materials?: string;
   practicing?: string;
 };
 
+const botanicalBeastiesFramed: ArtworkImage = {
+  src: FramedArt,
+  alt: "Four Botanical Beasties posters framed together",
+  width: 3292,
+  height: 4364,
+};
+
 export const artworks: Artwork[] = [
+  {
+    id: "rangitoto-matariki",
+    title: "Rangitoto at Matariki",
+    medium: "Digital",
+    src: RangitotoArt,
+    alt: "Illustration of Rangitoto beneath Matariki whetū and a waning crescent moon before dawn.",
+    width: 4096,
+    height: 2816,
+    description: "A view of Rangitoto near dawn on 10 July 2026, with Matariki whetū and a waning crescent moon on Kāne, the 27th day of the Hawaiian lunar calendar.",
+    materials: "Procreate",
+    practicing: "Exploring a pre-dawn sky inspired by Van Gogh’s Starry Night",
+  },
+  {
+    id: "caterday",
+    title: "Caterday",
+    medium: "Traditional",
+    src: CaterdayArt,
+    alt: "Cat illustration",
+    width: 1886,
+    height: 1886,
+    detailWidthPercent: 80,
+    description: "May 2026",
+    materials: "Posca and Molotow acrylic markers in a Leuchtturm1917 notebook",
+  },
   {
     id: "abstract-sunset",
     title: "Abstract sunset",
@@ -77,16 +120,23 @@ export const artworks: Artwork[] = [
     materials: "Posca and Molotow acrylic markers in a Leuchtturm1917 notebook",
   },
   {
-    id: "rangitoto-matariki",
-    title: "Rangitoto at Matariki",
+    id: "animal-series",
+    title: "Botanical Beasties",
     medium: "Digital",
-    src: RangitotoArt,
-    alt: "Illustration of Rangitoto beneath Matariki whetū and a waning crescent moon before dawn.",
-    width: 4096,
-    height: 2816,
-    description: "A view of Rangitoto near dawn on 10 July 2026, with Matariki whetū and a waning crescent moon on Kāne, the 27th day of the Hawaiian lunar calendar.",
+    src: HartArt,
+    alt: "Hart poster",
+    width: 1200,
+    height: 1800,
+    cover: botanicalBeastiesFramed,
+    detailWidthPercent: 80,
+    description: "Four posters I made for the Botanical Beasties. I started with black and white because it's nice to focus on the idea and composition. Then I added colour themes and tried other compositions.  I ended up making patterns out of each illustration.  All up on my instagram.",
     materials: "Procreate",
-    practicing: "Exploring a pre-dawn sky inspired by Van Gogh’s Starry Night",
+    additionalImages: [
+      { src: HareArt, alt: "Hare poster", width: 1200, height: 1800 },
+      { src: StarlingArt, alt: "Starling poster", width: 1200, height: 1800 },
+      { src: HedwigArt, alt: "Hedwig owl poster", width: 1200, height: 1800 },
+      botanicalBeastiesFramed,
+    ],
   },
 ];
 
