@@ -54,7 +54,8 @@ export const myArtIntro = {
     sectionLabel: "What I make",
     heading1: "Practice ",
     heading2: "Makes Permanent",
-    desc: "There was a stretch where my “drawing” was nothing but wireframes—boxes, arrows, and flows.  In tech, there’s an assumption that if you’re a designer, you must have drawing skills, right? Well, that was not always the case for my work. In recent years, I practice my creativity through illustration and coding. I explore art across styles, and I keep building my self-taught practice in both digital and traditional mediums. Making something, just for the sake of it, keeps me curious, stretches my abilities, and—honestly—keeps it fun.", 
+    desc: "There was a stretch where my “drawing” was nothing but wireframes—boxes, arrows, and flows.  In tech, there’s an assumption that if you’re a designer, you must have drawing skills, right? Well, that was not always the case for my work.",
+    descContinued: "In recent years, I practice my creativity through illustration and coding. I explore art across styles, and I keep building my self-taught practice in both digital and traditional mediums. Making something, just for the sake of it, keeps me curious, stretches my abilities, and—honestly—keeps it fun.",
 };
 
 type ArtworkImage = {
