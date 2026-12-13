@@ -69,12 +69,13 @@ type Artwork = ArtworkImage & {
   id: string;
   title: string;
   medium: "Traditional" | "Digital";
-  cover?: ArtworkImage;
-  additionalImages?: ArtworkImage[];
-  detailWidthPercent?: number;
   description: string;
-  materials?: string;
-  practicing?: string;
+  materials: string;
+  practicing: string;
+  detailWidthPercent: number;
+  squareCorners: boolean;
+  cover: ArtworkImage | null;
+  additionalImages: ArtworkImage[];
 };
 
 const botanicalBeastiesFramed: ArtworkImage = {
@@ -89,54 +90,68 @@ export const artworks: Artwork[] = [
     id: "rangitoto-matariki",
     title: "Rangitoto at Matariki",
     medium: "Digital",
+    description: "A view of Rangitoto near dawn on 10 July 2026, with Matariki whetū and a waning crescent moon on Kāne, the 27th day of the Hawaiian lunar calendar.",
+    materials: "Procreate",
+    practicing: "Exploring a pre-dawn sky inspired by Van Gogh’s Starry Night",
     src: RangitotoArt,
     alt: "Illustration of Rangitoto beneath Matariki whetū and a waning crescent moon before dawn.",
     width: 4096,
     height: 2816,
-    description: "A view of Rangitoto near dawn on 10 July 2026, with Matariki whetū and a waning crescent moon on Kāne, the 27th day of the Hawaiian lunar calendar.",
-    materials: "Procreate",
-    practicing: "Exploring a pre-dawn sky inspired by Van Gogh’s Starry Night",
+    detailWidthPercent: 100,
+    squareCorners: false,
+    cover: null,
+    additionalImages: [],
   },
   {
     id: "caterday",
     title: "Caterday",
     medium: "Traditional",
+    description: "Purrfect Ginger / May 2026",
+    materials: "Posca and Molotow acrylic markers in a Leuchtturm1917 notebook",
+    practicing: "",
     src: CaterdayArt,
-    alt: "Cat illustration",
+    alt: "Purrfect Ginger / May 2026, Cat illustration",
     width: 1886,
     height: 1886,
     detailWidthPercent: 80,
-    description: "May 2026",
-    materials: "Posca and Molotow acrylic markers in a Leuchtturm1917 notebook",
+    squareCorners: true,
+    cover: null,
+    additionalImages: [],
   },
   {
     id: "abstract-sunset",
-    title: "Abstract sunset",
+    title: "Sunset",
     medium: "Traditional",
+    description: "A sketchbook study of a sunset at the beach, using bands of colour and repeated marks to suggest light on the water.",
+    materials: "Posca and Molotow acrylic markers in a Leuchtturm1917 notebook",
+    practicing: "",
     src: SunsetArt,
     alt: "Abstract beach sunset with bands of pink, teal, and orange, dotted with bright marks and stars.",
     width: 937,
     height: 1350,
     detailWidthPercent: 80,
-    description: "A sketchbook study of a sunset at the beach, using bands of colour and repeated marks to suggest light on the water.",
-    materials: "Posca and Molotow acrylic markers in a Leuchtturm1917 notebook",
+    squareCorners: false,
+    cover: null,
+    additionalImages: [],
   },
   {
     id: "animal-series",
     title: "Botanical Beasties",
     medium: "Digital",
+    description: "Four posters I made for the Botanical Beasties. I started with black and white because it's nice to focus on the idea and composition. Then I added colour themes and tried other compositions.  I ended up making patterns out of each illustration.  All up on my instagram.",
+    materials: "Procreate",
+    practicing: "",
     src: HartArt,
     alt: "Hart poster",
     width: 1200,
     height: 1800,
-    cover: botanicalBeastiesFramed,
     detailWidthPercent: 80,
-    description: "Four posters I made for the Botanical Beasties. I started with black and white because it's nice to focus on the idea and composition. Then I added colour themes and tried other compositions.  I ended up making patterns out of each illustration.  All up on my instagram.",
-    materials: "Procreate",
+    squareCorners: false,
+    cover: botanicalBeastiesFramed,
     additionalImages: [
       { src: HareArt, alt: "Hare poster", width: 1200, height: 1800 },
       { src: StarlingArt, alt: "Starling poster", width: 1200, height: 1800 },
-      { src: HedwigArt, alt: "Hedwig owl poster", width: 1200, height: 1800 },
+      { src: HedwigArt, alt: "Hedgehog poster", width: 1200, height: 1800 },
       botanicalBeastiesFramed,
     ],
   },

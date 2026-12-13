@@ -21,7 +21,7 @@ export function ArtGallery() {
   const visiblePieces = artworks.filter((piece) => filter === "All" || piece.medium === filter);
   const index = visiblePieces.findIndex((piece) => piece.id === selectedId);
   const selected = visiblePieces[index];
-  const images = selected ? [selected, ...(selected.additionalImages ?? [])] : [];
+  const images = selected ? [selected, ...selected.additionalImages] : [];
   const activeImage = images[imageIndex];
   const detailOpen = Boolean(selected);
 
@@ -124,10 +124,10 @@ export function ArtGallery() {
                 initial={reduceMotion ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: reduceMotion ? 0 : 0.18 }}
-                className={`mx-auto overflow-hidden bg-card ${selected.id === "caterday" ? "" : "rounded-2xl"}`}
+                className={`mx-auto overflow-hidden bg-card ${selected.squareCorners ? "" : "rounded-2xl"}`}
                 style={{
                   aspectRatio: `${activeImage.width} / ${activeImage.height}`,
-                  width: `${selected.detailWidthPercent ?? 100}%`,
+                  width: `${selected.detailWidthPercent}%`,
                 }}
               >
                 <img src={activeImage.src} alt={activeImage.alt} width={activeImage.width} height={activeImage.height} className="block h-auto w-full rounded-[inherit]" />
@@ -211,7 +211,7 @@ export function ArtGallery() {
                     setImageIndex(0);
                     setSelectedId(piece.id);
                   }}
-                  className={`group relative mb-3 block w-full break-inside-avoid overflow-hidden bg-card text-left ${piece.id === "caterday" ? "" : "rounded-2xl"} ${focusRing}`}
+                  className={`group relative mb-3 block w-full break-inside-avoid overflow-hidden bg-card text-left ${piece.squareCorners ? "" : "rounded-2xl"} ${focusRing}`}
                 >
                   <span className="block rounded-t-[inherit]" style={{ aspectRatio: `${cover.width} / ${cover.height}` }}>
                     <img
