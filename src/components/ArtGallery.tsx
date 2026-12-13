@@ -1,13 +1,13 @@
 import { useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Instagram } from "lucide-react";
 import { artworks } from "../data/portfolioData";
 
 const filters = ["All", "Traditional", "Digital"] as const;
 const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--primary)]";
-const control = `inline-flex min-h-11 items-center gap-2 rounded-xl border border-white/20 px-4 py-2 text-sm text-main hover:bg-glass-12 ${focusRing}`;
+const control = `inline-flex min-h-11 items-center gap-2 rounded-xl border border-white/20 px-4 py-2 text-sm font-bold uppercase text-main transition-colors hover-social ${focusRing}`;
 
-const seriesControl = `inline-flex size-11 items-center justify-center rounded-full text-main hover:bg-glass-12 ${focusRing}`;
+const seriesControl = `inline-flex size-11 items-center justify-center rounded-full text-main transition-colors hover:bg-glass-12 hover-social ${focusRing}`;
 
 export function ArtGallery() {
   const [filter, setFilter] = useState<(typeof filters)[number]>("All");
@@ -174,18 +174,28 @@ export function ArtGallery() {
         </div>
       ) : (
         <>
-          <div role="group" aria-label="Filter artwork by medium" className="mb-5 flex flex-wrap gap-3">
-            {filters.map((option) => (
-              <button
-                key={option}
-                type="button"
-                className={`${control} aria-pressed:border-[var(--primary)] aria-pressed:bg-glass-12`}
-                aria-pressed={filter === option}
-                onClick={() => setFilter(option)}
-              >
-                {option}
-              </button>
-            ))}
+          <div className="mb-5 flex flex-wrap items-center gap-3">
+            <div role="group" aria-label="Filter artwork by medium" className="flex flex-wrap gap-3">
+              {filters.map((option) => (
+                <button
+                  key={option}
+                  type="button"
+                  className={`${control} aria-pressed:border-[var(--primary)] aria-pressed:bg-glass-12`}
+                  aria-pressed={filter === option}
+                  onClick={() => setFilter(option)}
+                >
+                  {option}
+                </button>
+              ))}
+            </div>
+            <a
+              href="https://www.instagram.com/nanicured/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${control} ml-auto`}
+            >
+              <Instagram size={18} aria-hidden="true" /> My Instagram
+            </a>
           </div>
 
           <div className="columns-1 gap-3 sm:columns-2 lg:columns-3">

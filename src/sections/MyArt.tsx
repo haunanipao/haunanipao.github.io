@@ -7,11 +7,6 @@ import { fadeUp, stagger } from '../styles/animations';
 import { myArtIntro } from '../data/portfolioData';
 import { ArtGallery } from "../components/ArtGallery";
 
-const instaInfo = {
-  label: "My Instagram",
-  href: "https://www.instagram.com/nanicured/",
-};
-
 export const MyArt = () => {
   return (
     <section id="myArt" className="py-24 px-6 lg:px-12 z-10 relative">
@@ -33,23 +28,12 @@ export const MyArt = () => {
           </div>
         </motion.div>
 
-        <motion.div {...fadeUp} className="flex flex-col items-center gap-12"
+        <motion.div {...fadeUp}
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
         >
           <ArtGallery />
-
-          <div className="flex flex-wrap justify-center gap-6">
-            <a
-              href={instaInfo.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full  font-bold transition-all duration-200 text-white border-4 border-card hover-social font-reading text-base uppercase tracking-widest"
-            >
-              {instaInfo.label}
-            </a>
-          </div>
         </motion.div>
       </motion.div>
     </section>
