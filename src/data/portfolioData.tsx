@@ -179,6 +179,13 @@ export const caseStudies = [
     link: "https://kaulana-mahina.vercel.app",
     linkText: "View live",
   },
+    {
+    tag: "Full Stack Dev · Web3 · Hackathon",
+    title: "Happy Honu \u2014 Web3 Game",
+    desc: "Built for READY PLAYER 3, thirdweb\u2019s Web3 gaming hackathon, with a Hawai\u02BBi-connected team. Inspired by Flappy Bird, Happy Honu is an endless swimmer with NFT integration, built in Unity with C# and the thirdweb SDK\u2014my first hackathon as a developer, diving into Web3 and blockchain.",
+    link: "https://devpost.com/software/happy-honu",
+    linkText: "View project",
+  },
   {
     tag: "Web3 · Fusion Talks · Developer Relations ",
     title: "A Designer\u2019s Journey in Art, Tech, and Web3",
@@ -193,13 +200,7 @@ export const caseStudies = [
     link: "https://haunanipao.medium.com/the-secretlyimprov-codesign-workshop-unexpected-ideas-take-root-4ecb61547d15",
     linkText: "Read case study",
   },
-  {
-    tag: "Full Stack Dev · Web3 · Hackathon",
-    title: "Happy Honu \u2014 Web3 Game",
-    desc: "Built for READY PLAYER 3, thirdweb\u2019s Web3 gaming hackathon, with a Hawai\u02BBi-connected team. Inspired by Flappy Bird, Happy Honu is an endless swimmer with NFT integration, built in Unity with C# and the thirdweb SDK\u2014my first hackathon as a developer, diving into Web3 and blockchain.",
-    link: "https://devpost.com/software/happy-honu",
-    linkText: "View project",
-  },
+
 
 ];
 
