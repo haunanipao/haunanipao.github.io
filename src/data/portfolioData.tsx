@@ -177,29 +177,29 @@ export const caseStudies = [
     title: "Kaulana Mahina | Hawaiian Lunar Calendar",
     desc: "A real-time Hawaiian lunar cycle tracking app that calculates nightly moon phases, grounded in how pre-contact Hawaiians understood time through the natural world. This project is my way of reconnecting with ancestral knowledge through code—using live astronomical data in a modular React system that evolves as I do.",
     link: "https://kaulana-mahina.vercel.app",
-    linkText: "View live",
+    linkText: "View tonight's moon phase",
   },
     {
     tag: "Full Stack Dev · Web3 · Hackathon",
     title: "Happy Honu \u2014 Web3 Game",
     desc: "Built for READY PLAYER 3, thirdweb\u2019s Web3 gaming hackathon, with a Hawai\u02BBi-connected team. Inspired by Flappy Bird, Happy Honu is an endless swimmer with NFT integration, built in Unity with C# and the thirdweb SDK\u2014my first hackathon as a developer, diving into Web3 and blockchain.",
-    link: "https://devpost.com/software/happy-honu",
-    linkText: "View project",
+    link: "https://happyhonu.vercel.app/",
+    linkText: "Play Happy Honu",
   },
-  {
-    tag: "Web3 · Fusion Talks · Developer Relations ",
-    title: "A Designer\u2019s Journey in Art, Tech, and Web3",
-    desc: "I share my maker journey across tech and creativity, expanding my skills through hands-on Web3 projects and experiences. From coding in hackathons and supporting Web3 developer relations for an artist app on Polygon, to creating and hosting Fusion Talks\u2014deep conversations with people building in Web3.",
-    link: "https://haunanipao.medium.com/exploring-the-intersection-a-designers-journey-in-art-tech-and-web3-collaboration-e4bb14969fcb",
-    linkText: "Read case study",
-  },
-  {
-    tag: "Codesign Workshop · Community",
-    title: "#SecretlyImprov Codesign Workshop",
-    desc: "Organised and supported #SecretlyImprov, a co-design workshop blending UX and improv, in collaboration with a colleague who led the techniques. Created event collateral and helped shape the experience, exploring how casual design conversations spark unexpected ideas. Featured at UX Auckland community events.",
-    link: "https://haunanipao.medium.com/the-secretlyimprov-codesign-workshop-unexpected-ideas-take-root-4ecb61547d15",
-    linkText: "Read case study",
-  },
+  // {
+  //   tag: "Web3 · Fusion Talks · Developer Relations ",
+  //   title: "A Designer\u2019s Journey in Art, Tech, and Web3",
+  //   desc: "I share my maker journey across tech and creativity, expanding my skills through hands-on Web3 projects and experiences. From coding in hackathons and supporting Web3 developer relations for an artist app on Polygon, to creating and hosting Fusion Talks\u2014deep conversations with people building in Web3.",
+  //   link: "https://haunanipao.medium.com/exploring-the-intersection-a-designers-journey-in-art-tech-and-web3-collaboration-e4bb14969fcb",
+  //   linkText: "Read case study",
+  // },
+  // {
+  //   tag: "Codesign Workshop · Community",
+  //   title: "#SecretlyImprov Codesign Workshop",
+  //   desc: "Organised and supported #SecretlyImprov, a co-design workshop blending UX and improv, in collaboration with a colleague who led the techniques. Created event collateral and helped shape the experience, exploring how casual design conversations spark unexpected ideas. Featured at UX Auckland community events.",
+  //   link: "https://haunanipao.medium.com/the-secretlyimprov-codesign-workshop-unexpected-ideas-take-root-4ecb61547d15",
+  //   linkText: "Read case study",
+  // },
 
 
 ];
