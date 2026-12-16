@@ -11,6 +11,8 @@ import HareArt from '../assets/hare.jpg';
 import HartArt from '../assets/hart.jpg';
 import HedwigArt from '../assets/hedwig.jpg';
 import StarlingArt from '../assets/starling.jpg';
+import KaulanaMahinaImage from '../assets/kaulanamahina.png';
+import HappyHonuImage from '../assets/happyhonu.png';
 import {
   Calendar,  Github,  Linkedin,  Link2,  Menu,  X,  Code,  Users,  Lightbulb,  Palette,  Target,  Compass,  MessageCircle,  Search,  ArrowRight,  ArrowUpRight,  Sparkles,} from "lucide-react";
 
@@ -175,6 +177,7 @@ export const caseStudies = [
     {
     tag: "Cultural Tech · React · Work in Progress",
     title: "Kaulana Mahina | Hawaiian Lunar Calendar",
+    image: { src: KaulanaMahinaImage, width: 1254, height: 848 },
     desc: "A real-time Hawaiian lunar cycle tracking app that calculates nightly moon phases, grounded in how pre-contact Hawaiians understood time through the natural world. This project is my way of reconnecting with ancestral knowledge through code—using live astronomical data in a modular React system that evolves as I do.",
     link: "https://kaulana-mahina.vercel.app",
     linkText: "View tonight's moon phase",
@@ -182,7 +185,8 @@ export const caseStudies = [
     {
     tag: "Full Stack Dev · Web3 · Hackathon",
     title: "Happy Honu \u2014 Web3 Game",
-    desc: "Built for READY PLAYER 3, thirdweb\u2019s Web3 gaming hackathon, with a Hawai\u02BBi-connected team. Inspired by Flappy Bird, Happy Honu is an endless swimmer with NFT integration, built in Unity with C# and the thirdweb SDK\u2014my first hackathon as a developer, diving into Web3 and blockchain.",
+    image: { src: HappyHonuImage, width: 1635, height: 1259 },
+    desc: "Built for READY PLAYER 3, thirdweb\u2019s Web3 gaming hackathon, with a Hawai\u02BBi-connected team. Inspired by Flappy Bird, Happy Honu is an endless swimmer built in Unity with C# and the thirdweb SDK\u2014my first hackathon as a developer, diving into Web3 and blockchain. I've updated it to to be playable in a browser on desktop and mobile.",
     link: "https://happyhonu.vercel.app/",
     linkText: "Play Happy Honu",
   },

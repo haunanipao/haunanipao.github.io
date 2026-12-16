@@ -34,6 +34,21 @@ export const Work = () => {
               <div
                 key={i}
                 className="p-8 rounded-2xl border transition-all duration-300 group bg-card border-card hover-card-dsn">
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block mb-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                >
+                  <img
+                    src={item.image.src}
+                    alt={item.linkText}
+                    width={item.image.width}
+                    height={item.image.height}
+                    loading="lazy"
+                    className="block w-full aspect-[1254/848] rounded-lg object-cover"
+                  />
+                </a>
                 <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase mb-4 text-secondary">
                   {item.tag}
                 </span>
@@ -56,4 +71,3 @@ export const Work = () => {
       </section>
   );
 };
-  
