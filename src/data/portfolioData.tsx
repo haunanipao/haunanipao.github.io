@@ -170,7 +170,7 @@ export const workIntro = {
     sectionLabel: "Selected Work",
     heading1: "My Adventures in ",
     heading2: "Making and Participating",
-    desc: "These are some of the explorations I've done in Design, Coding and Web 3.",
+    desc: "These are some of the explorations I've done in Design, Coding and Art.",
   };
 
 export const caseStudies = [  
@@ -183,10 +183,10 @@ export const caseStudies = [
     linkText: "View tonight's moon phase",
   },
     {
-    tag: "Full Stack Dev · Web3 · Hackathon",
+    tag: "Full Stack Dev · LLM · Web 3 Hackathon",
     title: "Happy Honu \u2014 Web3 Game",
     image: { src: HappyHonuImage, width: 1635, height: 1259 },
-    desc: "Built for READY PLAYER 3, thirdweb\u2019s Web3 gaming hackathon, with a Hawai\u02BBi-connected team. Inspired by Flappy Bird, Happy Honu is an endless swimmer built in Unity with C# and the thirdweb SDK\u2014my first hackathon as a developer, diving into Web3 and blockchain. I've updated it to to be playable in a browser on desktop and mobile.",
+    desc: "Some 3 years later after the thirdweb Web3 gaming hackathon, I revisited Happy Honu through a 4 day agentic collaboration with Codex, modernising the codebase, redesigning the mobile and desktop experiences, and adding social and web authentication, persistent layer scores and achievements.",
     link: "https://happyhonu.vercel.app/",
     linkText: "Play Happy Honu",
   },
@@ -278,39 +278,40 @@ export const principleIntro = {
     sectionLabel: "How I Work",
     heading1: "My Design Principles & ",
     heading2: "Collaboration Philosophy",
-    desc: "My approach to design—how I think, collaborate, and build. They reflect my values, methodologies, and priorities when it comes to designing solutions.",
+    desc: "How I think, collaborate and build is shaped by curiosity, human experience and a willingness to explore. I bring together design, technology and human–AI collaboration to create thoughtful solutions, continually questioning, learning and refining along the way.",
+    retrospective: "I approach working with artificial intelligence much as I approach working with people — with curiosity, respect, clear communication and a willingness to question. I work with large language models (LLMs) and autonomous coding agents to research, explore, prototype and build. I delegate execution, interrogate reasoning, test assumptions and take responsibility for the decisions that shape the final experience. Understanding why something works is as important to me as getting it to work.",
   };
 
 export const designPrinciples = [
   {
     icon: "Target",
     title: "Plan",
-    desc: "I like a plan of what needs to get done. Time spent in planning helps anticipate issues and changes that come down the work stream, yet not derail the progress of the work.",
+    desc: "I like to establish intentions, constraints and priorities before diving into solutions. I use AI to explore possibilities, anticipate challenges and break complex problems into manageable tasks, leaving room for discovery and change.",
   },
   {
     icon: "Users",
     title: "Collaborate",
-    desc: "I like to form collaboration agreements with others so we know how to work effectively and respectfully to our constraints \u2014 preferably over a hot beverage.",
+    desc: "I form working agreements with people and AI agents, defining expectations, responsibilities and boundaries. I value respectful communication, constructive disagreement and shared understanding — preferably over a hot beverage.",
   },
   {
     icon: "Search",
     title: "Research",
-    desc: "I like to give myself time to research the problem I'm solving. I use various quant/qual techniques to understand different perspectives, because it helps to form a concept that solves the problem.",
+    desc: "I use qualitative and quantitative research to understand people and their experiences. I work with LLMs to investigate unfamiliar subjects, explore alternative perspectives and challenge assumptions, verifying findings against evidence and lived experience.",
   },
   {
     icon: "MessageCircle",
     title: "Feedback",
-    desc: "I like to get feedback and interview people for \u201Cshow and tell\u201D sessions as I conceptualise solutions. I like them to tell me what\u2019s important to them, and what they need.",
+    desc: "I invite people into the design process through conversation, observation and show-and-tell sessions. I use AI to explore alternatives and accelerate iteration, while keeping human feedback central to evaluating the experience.",
   },
   {
     icon: "Palette",
     title: "Focused Design",
-    desc: "I design heuristically, crafting solutions that address the gestalt of our human condition within technology scenarios. I dip into a focused design mode for solutions that describe the user experience from different perspectives.",
+    desc: "I bring human experience, cultural context and technical understanding into my design decisions. I work with AI coding agents to prototype, implement and refine solutions, retaining creative direction and responsibility for the outcome.",
   },
   {
     icon: "Compass",
     title: "Explore & Grow",
-    desc: "I explore new technologies to grow knowledge and make things with other curious collaborators, using my organisational, artistic and coding skills. These activities strengthen my learnings through repetition and practice.",
+    desc: "I explore emerging technologies through making. Working alongside people and AI agents allows me to investigate unfamiliar territory, ask why, develop new skills and put learning into practice. And Practice Makes Permanent.",
   },
 ];
 
